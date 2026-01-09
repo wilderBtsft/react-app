@@ -1,5 +1,5 @@
 export const HooksApp = () => {
-  return <div>
-		<h1>Hola Mundo</h1>
+  return <div className="bg-gradient">
+		<h1 className="font-bold ">Hola Mundo</h1>
 	</div>;
 };
